@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box img {
+    width: 217px;
+    height: 99px;
+    margin-left: 75px;
+    margin-top: 20px;
+}
+
+.box ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 66px;
+    margin-top: -4pc;
+    margin-left: 180px;
+    font-size: 20px;
+}
+
+.box button {
+    width:150px;
+    height: 40px;
+    background-color: rgb(241, 241, 41);
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    float: right;
+    margin-right: 75px;
+    margin-top: -28px;
+    font-size: 17px;
+}
+.box1 video {
+    width: 100%;
+    height: 74vh;
+    object-fit: cover;
+}
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    width: 70%;
+    height: 20pc;
+    margin-left: 5pc;
+    margin-top: 3pc;
+}
